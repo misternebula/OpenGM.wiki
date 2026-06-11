@@ -23,6 +23,7 @@ Takes a bool from the stack, and branches to the provided label if the value is 
 ## CALL
 ## CALLV
 ## CHKINDEX
+## CHKNULLISH
 ## CMP
 ## CONV
 
@@ -30,6 +31,8 @@ Takes a bool from the stack, and branches to the provided label if the value is 
 ## DUP
 
 ## EXIT
+
+## ISSTATICOK
 
 ## MOD
 ## MUL
@@ -45,12 +48,14 @@ Takes a bool from the stack, and branches to the provided label if the value is 
 ## POPZ
 Takes one value from the stack and discards it.
 ## PUSH
+## PUSHAC
 ## PUSHAF
 ## PUSHBLTN
 ## PUSHENV
 ## PUSHGLB
-## PUSHLOC
 ## PUSHI
+## PUSHLOC
+## PUSHREF
 
 ## REM
 ## RESTOREAREF
@@ -59,6 +64,7 @@ Takes an RValue from the stack and returns it, stopping code execution.
 
 ## SAVEAREF
 ## SETOWNER
+## SETSTATIC
 ## SHL
 ## SHR
 ## SUB
